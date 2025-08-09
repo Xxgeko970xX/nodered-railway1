@@ -1,0 +1,15 @@
+{
+  "name": "nodered-railway",
+  "version": "1.0.0",
+  "description": "Node-RED en Railway con dashboard y auth",
+  "main": "index.js",
+  "scripts": {
+    "start": "node-red -v -u . --port ${PORT}"
+  },
+  "dependencies": {
+    "node-red": "^4.0.0",
+    "node-red-dashboard": "^3.6.0",
+    "node-red-contrib-s7": "^2.2.3",
+    "node-red-contrib-auth": "^1.0.5"
+  }
+}
